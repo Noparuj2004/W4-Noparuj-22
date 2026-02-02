@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "152425120597",
+    "project_id": "w4-noparuj-22",
+    "storage_bucket": "w4-noparuj-22.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:152425120597:android:b88a9ce2614db1dd3a65dc",
+        "android_client_info": {
+          "package_name": "com.example.w4_noparuj_22"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn0wcAaSXj8baTmkk64BBXazuiSn3ctZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
